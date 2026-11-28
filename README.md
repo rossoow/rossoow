@@ -1,4 +1,4 @@
-# Hi there, I'm Gabriel! 👋
+# Hi there, I'm Gabriel!
 ### Computer Engineering Student @ USP | Aspiring Machine Learning Engineer
 
 I am a Computer Engineering student at the University of São Paulo (globally ranked in the top 0.6%) with a profound foundation in applied mathematics. I specialize in bridging the gap between complex algorithmic theory and production-grade software, focusing on building reliable end-to-end machine learning pipelines and scalable data architectures.
